@@ -1,0 +1,360 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.70,0:00:05.97,Default,,0,0,0,,[Panting] Acmetropolis
+Dialogue: 0,0:00:05.97,0:00:08.34,Default,,0,0,0,,is under siege from\Na mysterious new threat,
+Dialogue: 0,0:00:08.33,0:00:11.76,Default,,0,0,0,,some kind of terrifying\Nmonster machine!
+Dialogue: 0,0:00:11.77,0:00:13.27,Default,,0,0,0,,Reports say it was stolen
+Dialogue: 0,0:00:13.27,0:00:15.64,Default,,0,0,0,,from the acmetropolis\Nweapons laboratory,
+Dialogue: 0,0:00:15.63,0:00:17.73,Default,,0,0,0,,code-named the trolbot 9000.
+Dialogue: 0,0:00:17.73,0:00:21.36,Default,,0,0,0,,The loonatics are\Nvaliantly fighting to stop it.
+Dialogue: 0,0:00:24.33,0:00:26.26,Default,,0,0,0,,On 3, Lexi.
+Dialogue: 0,0:00:33.53,0:00:36.60,Default,,0,0,0,,Ace: We brought it down!\NYou in position, tech?
+Dialogue: 0,0:00:36.60,0:00:38.23,Default,,0,0,0,,Don't worry, ace.
+Dialogue: 0,0:00:38.23,0:00:40.46,Default,,0,0,0,,My metalo-converter\Nwill neutralize it.
+Dialogue: 0,0:00:48.10,0:00:49.97,Default,,0,0,0,,Let's jam!
+Dialogue: 0,0:00:49.97,0:00:52.07,Default,,0,0,0,,Closin' in on ya, tech.
+Dialogue: 0,0:00:52.07,0:00:54.10,Default,,0,0,0,,Almost there.
+Dialogue: 0,0:01:01.53,0:01:02.83,Default,,0,0,0,,[Whimpers]
+Dialogue: 0,0:01:08.47,0:01:10.20,Default,,0,0,0,,Split up!
+Dialogue: 0,0:01:12.17,0:01:15.80,Default,,0,0,0,,Now you'll see what a superior\Nhero this duck really is.
+Dialogue: 0,0:01:15.80,0:01:19.30,Default,,0,0,0,,How 'bout a robot omelet, buddy?
+Dialogue: 0,0:01:20.30,0:01:21.40,Default,,0,0,0,,Aah!
+Dialogue: 0,0:01:21.40,0:01:24.53,Default,,0,0,0,,Eh... uh... lucky for me\Nit was a tar egg.
+Dialogue: 0,0:01:25.70,0:01:27.47,Default,,0,0,0,,Come to papa...
+Dialogue: 0,0:01:27.47,0:01:30.07,Default,,0,0,0,,Rev, the turbo-reverse\Nmodulator!
+Dialogue: 0,0:01:35.90,0:01:38.27,Default,,0,0,0,,Eat dust, trol!
+Dialogue: 0,0:01:40.60,0:01:42.63,Default,,0,0,0,,You already reversed\Nthe reverse modulator,
+Dialogue: 0,0:01:42.63,0:01:43.73,Default,,0,0,0,,didn't you?
+Dialogue: 0,0:01:43.73,0:01:45.06,Default,,0,0,0,,I sure did.\NWasn't I supposed to?
+Dialogue: 0,0:01:45.07,0:01:48.54,Default,,0,0,0,,Hold that thought.\N[Whimpers]
+Dialogue: 0,0:01:57.70,0:01:59.47,Default,,0,0,0,,Aah! Oh!
+Dialogue: 0,0:01:59.47,0:02:01.40,Default,,0,0,0,,Ooh-oof-oh!
+Dialogue: 0,0:02:04.37,0:02:06.24,Default,,0,0,0,,Huh?
+Dialogue: 0,0:02:12.47,0:02:14.60,Default,,0,0,0,,In the year 2772,
+Dialogue: 0,0:02:14.60,0:02:18.13,Default,,0,0,0,,a meteor strikes\Nthe city planet of acmetropolis,
+Dialogue: 0,0:02:18.13,0:02:19.76,Default,,0,0,0,,knocking it off its axis.
+Dialogue: 0,0:02:19.77,0:02:23.07,Default,,0,0,0,,This cosmic event releases\Nsupernatural forces,
+Dialogue: 0,0:02:23.07,0:02:24.67,Default,,0,0,0,,unleashing a new kind of hero...
+Dialogue: 0,0:02:24.67,0:02:27.30,Default,,0,0,0,,The loonatics.
+Dialogue: 0,0:02:35.70,0:02:38.43,Default,,0,0,0,,[Choral singing]
+Dialogue: 0,0:03:10.33,0:03:12.20,Default,,0,0,0,,Oh... oh!
+Dialogue: 0,0:03:12.63,0:03:14.63,Default,,0,0,0,,Aah!
+Dialogue: 0,0:03:14.63,0:03:16.83,Default,,0,0,0,,Oh... oh! Whoa!
+Dialogue: 0,0:03:16.83,0:03:18.46,Default,,0,0,0,,That was some dream!
+Dialogue: 0,0:03:18.47,0:03:21.24,Default,,0,0,0,,At least I think\Nit was a dream.
+Dialogue: 0,0:03:33.97,0:03:35.34,Default,,0,0,0,,Morning, ace. You look\Nreally run down.
+Dialogue: 0,0:03:35.33,0:03:37.20,Default,,0,0,0,,I'm making my super booster\Npick-me-up shake.
+Dialogue: 0,0:03:37.20,0:03:38.70,Default,,0,0,0,,You like one?\NHow 'bout it?
+Dialogue: 0,0:03:38.70,0:03:42.23,Default,,0,0,0,,Thanks there, rev,\Nbut I'm too shaken for a shake.
+Dialogue: 0,0:03:46.10,0:03:47.80,Default,,0,0,0,,That's strange.
+Dialogue: 0,0:03:47.80,0:03:49.60,Default,,0,0,0,,Ace, toast is not strange.
+Dialogue: 0,0:03:49.60,0:03:51.63,Default,,0,0,0,,Unless duck makes it.\NThen... Watch out.
+Dialogue: 0,0:03:51.63,0:03:54.70,Default,,0,0,0,,Loonatics, your assistance\Nis urgently needed
+Dialogue: 0,0:03:54.70,0:03:57.40,Default,,0,0,0,,at the acmetropolis\Nmilitary weapons lab.
+Dialogue: 0,0:03:57.40,0:03:59.93,Default,,0,0,0,,The weapons lab\Nneeds help from us?
+Dialogue: 0,0:03:59.93,0:04:02.26,Default,,0,0,0,,But they have\Nall those... Weapons.
+Dialogue: 0,0:04:02.27,0:04:04.00,Default,,0,0,0,,Someone's broken in
+Dialogue: 0,0:04:04.00,0:04:06.87,Default,,0,0,0,,and is trying to steal\Nthe trolbot 9000.
+Dialogue: 0,0:04:06.87,0:04:08.80,Default,,0,0,0,,The trolbot 9000?
+Dialogue: 0,0:04:08.80,0:04:11.40,Default,,0,0,0,,No! Not the trolbot\N9000!
+Dialogue: 0,0:04:11.40,0:04:13.53,Default,,0,0,0,,What's the trolbot 9000 again?
+Dialogue: 0,0:04:13.53,0:04:16.86,Default,,0,0,0,,The most powerful\Nfighting machine ever created.
+Dialogue: 0,0:04:16.87,0:04:19.27,Default,,0,0,0,,Not... the trolbot\N9000...
+Dialogue: 0,0:04:19.27,0:04:21.30,Default,,0,0,0,,Duck... try to use\Nyour indoor voice.
+Dialogue: 0,0:04:21.30,0:04:23.73,Default,,0,0,0,,We'll get right on it.
+Dialogue: 0,0:04:23.73,0:04:25.40,Default,,0,0,0,,Zodavia out.
+Dialogue: 0,0:04:25.40,0:04:27.37,Default,,0,0,0,,Let's jet!
+Dialogue: 0,0:04:28.43,0:04:30.16,Default,,0,0,0,,[Ringing]
+Dialogue: 0,0:04:30.17,0:04:32.14,Default,,0,0,0,,Hello? Make it snappy,\Ngramps.
+Dialogue: 0,0:04:32.13,0:04:33.86,Default,,0,0,0,,We're on our way\Nto save the city!
+Dialogue: 0,0:04:33.87,0:04:35.67,Default,,0,0,0,,My name is Dr.\NFidel chroniker,
+Dialogue: 0,0:04:35.67,0:04:38.47,Default,,0,0,0,,and my grandson is\Ntotally out of control!
+Dialogue: 0,0:04:38.47,0:04:41.57,Default,,0,0,0,,And this is our problem\Nhow? We're super heroes.
+Dialogue: 0,0:04:41.57,0:04:43.27,Default,,0,0,0,,Send junior to bed\Nwithout his video games,
+Dialogue: 0,0:04:43.27,0:04:44.64,Default,,0,0,0,,and let us do our job!
+Dialogue: 0,0:04:44.63,0:04:45.83,Default,,0,0,0,,Ah...
+Dialogue: 0,0:04:45.83,0:04:48.83,Default,,0,0,0,,Oh, must we\Ngo through this again?
+Dialogue: 0,0:04:48.83,0:04:50.66,Default,,0,0,0,,[Groans] Ohh...
+Dialogue: 0,0:04:51.43,0:04:53.56,Default,,0,0,0,,[Alarm blares]
+Dialogue: 0,0:04:53.57,0:04:56.07,Default,,0,0,0,,Attention, all personnel!\NRed alert!
+Dialogue: 0,0:04:56.07,0:04:57.64,Default,,0,0,0,,Security has been breached!
+Dialogue: 0,0:04:57.63,0:05:01.56,Default,,0,0,0,,An unknown intruder has made\Nhis way to the weapons lab.
+Dialogue: 0,0:05:12.70,0:05:14.20,Default,,0,0,0,,How is he doing that?
+Dialogue: 0,0:05:14.20,0:05:15.23,Default,,0,0,0,,Put your hands up!
+Dialogue: 0,0:05:15.23,0:05:16.73,Default,,0,0,0,,Identify yourself,\Nor we'll shoot!
+Dialogue: 0,0:05:16.73,0:05:20.63,Default,,0,0,0,,The name's time skip,\Nand today belongs to me.
+Dialogue: 0,0:05:20.63,0:05:21.93,Default,,0,0,0,,That trol is mine...
+Dialogue: 0,0:05:21.93,0:05:22.96,Default,,0,0,0,,And I'm not hostile...
+Dialogue: 0,0:05:22.97,0:05:25.17,Default,,0,0,0,,I'm just reclaiming what's mine.
+Dialogue: 0,0:05:26.03,0:05:27.80,Default,,0,0,0,,The military stole my design,
+Dialogue: 0,0:05:27.80,0:05:30.73,Default,,0,0,0,,and now they're\Ngonna pay for it.
+Dialogue: 0,0:05:37.40,0:05:39.03,Default,,0,0,0,,[Gibberish]
+Dialogue: 0,0:05:39.03,0:05:40.93,Default,,0,0,0,,Yeah. It does look\Nworse than your room.
+Dialogue: 0,0:05:40.93,0:05:43.63,Default,,0,0,0,,The loonatics!\N[Coughs] At last.
+Dialogue: 0,0:05:43.63,0:05:45.00,Default,,0,0,0,,So glad you're here.
+Dialogue: 0,0:05:45.00,0:05:47.53,Default,,0,0,0,,I'm colonel trench.\NThis is my command.
+Dialogue: 0,0:05:47.53,0:05:48.56,Default,,0,0,0,,[Boom]
+Dialogue: 0,0:05:48.57,0:05:50.50,Default,,0,0,0,,Or... was.
+Dialogue: 0,0:05:50.50,0:05:52.20,Default,,0,0,0,,Follow me.
+Dialogue: 0,0:05:52.20,0:05:54.57,Default,,0,0,0,,Someone calling himself\Ntime skip has broken in,
+Dialogue: 0,0:05:54.57,0:05:57.70,Default,,0,0,0,,claiming we stole his design\Nfor the trolbot 9000.
+Dialogue: 0,0:05:57.70,0:06:00.20,Default,,0,0,0,,Not the trolbot 9000!
+Dialogue: 0,0:06:00.20,0:06:03.03,Default,,0,0,0,,I'm afraid so. We've been\Ntrying to pin him down,
+Dialogue: 0,0:06:03.03,0:06:06.16,Default,,0,0,0,,but he continues to breach\Nour security measures.
+Dialogue: 0,0:06:15.50,0:06:20.23,Default,,0,0,0,,Awesome! You're mine...\NAll mine!
+Dialogue: 0,0:06:20.23,0:06:22.96,Default,,0,0,0,,No! Don't let him\Nnear that system!
+Dialogue: 0,0:06:22.97,0:06:24.44,Default,,0,0,0,,If he gets inside that bot,
+Dialogue: 0,0:06:24.43,0:06:25.93,Default,,0,0,0,,nobody'll be able to stop him.
+Dialogue: 0,0:06:25.93,0:06:29.56,Default,,0,0,0,,Well, we're just\Nthe nobodies to try!
+Dialogue: 0,0:06:29.57,0:06:31.77,Default,,0,0,0,,Time out, loonatics!
+Dialogue: 0,0:06:54.60,0:06:56.90,Default,,0,0,0,,Time skip: Now that\NI'm in the driver's seat,
+Dialogue: 0,0:06:56.90,0:06:59.10,Default,,0,0,0,,let's show 'em what you got.
+Dialogue: 0,0:07:00.93,0:07:02.53,Default,,0,0,0,,Ace: Incoming!
+Dialogue: 0,0:07:06.80,0:07:09.80,Default,,0,0,0,,Hah hah hah hah hah!
+Dialogue: 0,0:07:09.80,0:07:11.47,Default,,0,0,0,,Rev: Tech, look out!\NI got ya!
+Dialogue: 0,0:07:17.47,0:07:18.70,Default,,0,0,0,,Come on, trolbot.
+Dialogue: 0,0:07:18.70,0:07:19.93,Default,,0,0,0,,We're outta here.
+Dialogue: 0,0:07:19.93,0:07:23.13,Default,,0,0,0,,Let's take a tour of this city.
+Dialogue: 0,0:07:30.93,0:07:32.00,Default,,0,0,0,,My new metalo-converter
+Dialogue: 0,0:07:32.00,0:07:33.23,Default,,0,0,0,,would turn that thing to dust,
+Dialogue: 0,0:07:33.23,0:07:35.20,Default,,0,0,0,,but it's back at headquarters.
+Dialogue: 0,0:07:35.20,0:07:37.07,Default,,0,0,0,,Right. You take rev\Nand prep it.
+Dialogue: 0,0:07:37.07,0:07:40.07,Default,,0,0,0,,We'll bring the trolbot\Nright to ya.
+Dialogue: 0,0:07:41.00,0:07:43.70,Default,,0,0,0,,Come on.\NLet's clean his clock.
+Dialogue: 0,0:07:45.20,0:07:47.50,Default,,0,0,0,,Lexi: Ace,\Nwhat's the plan?
+Dialogue: 0,0:07:47.50,0:07:49.73,Default,,0,0,0,,Take out his blades!
+Dialogue: 0,0:07:50.47,0:07:52.74,Default,,0,0,0,,Ace: On 3, Lexi!
+Dialogue: 0,0:07:59.23,0:08:02.83,Default,,0,0,0,,We brought it down!\NYou in position, tech?
+Dialogue: 0,0:08:02.83,0:08:03.90,Default,,0,0,0,,[Rumbling]
+Dialogue: 0,0:08:03.90,0:08:05.17,Default,,0,0,0,,Don't worry, ace,
+Dialogue: 0,0:08:05.17,0:08:08.10,Default,,0,0,0,,my metalo-converter\Nwill neutralize it.
+Dialogue: 0,0:08:11.60,0:08:13.53,Default,,0,0,0,,Come to papa.
+Dialogue: 0,0:08:15.77,0:08:20.30,Default,,0,0,0,,Ace: Keep hittin' 'em hard.\NThe plan's working.
+Dialogue: 0,0:08:20.30,0:08:21.50,Default,,0,0,0,,Time skip:\NYou crazy loonatics.
+Dialogue: 0,0:08:21.50,0:08:25.17,Default,,0,0,0,,Can't you see\NI'm indestructible?
+Dialogue: 0,0:08:26.40,0:08:29.73,Default,,0,0,0,,Keep driving him\Ntoward h.Q.
+Dialogue: 0,0:08:29.73,0:08:31.70,Default,,0,0,0,,Well, this oughta be fun.
+Dialogue: 0,0:08:31.70,0:08:34.10,Default,,0,0,0,,Time to bring down the house.
+Dialogue: 0,0:08:40.07,0:08:42.17,Default,,0,0,0,,Closin' in on you, tech.
+Dialogue: 0,0:08:42.17,0:08:43.70,Default,,0,0,0,,Almost there.
+Dialogue: 0,0:08:43.70,0:08:45.20,Default,,0,0,0,,I've had enough!
+Dialogue: 0,0:08:45.20,0:08:47.23,Default,,0,0,0,,I'm gonna blow up\Nyour headquarters.
+Dialogue: 0,0:08:47.23,0:08:50.13,Default,,0,0,0,,Rev... the turbo\Nreverse modulator!
+Dialogue: 0,0:08:54.73,0:08:56.80,Default,,0,0,0,,Eat dust, trol!
+Dialogue: 0,0:08:58.67,0:09:00.60,Default,,0,0,0,,You already reversed\Nthe reverse modulator...
+Dialogue: 0,0:09:00.60,0:09:01.63,Default,,0,0,0,,Didn't you?
+Dialogue: 0,0:09:01.63,0:09:02.53,Default,,0,0,0,,Just saving you time.
+Dialogue: 0,0:09:02.53,0:09:04.56,Default,,0,0,0,,Isn't that what you\Nwanted me to do?
+Dialogue: 0,0:09:04.57,0:09:05.74,Default,,0,0,0,,Hold... that... thought.
+Dialogue: 0,0:09:05.73,0:09:07.76,Default,,0,0,0,,[Whimpers]
+Dialogue: 0,0:09:15.53,0:09:19.46,Default,,0,0,0,,Give up, bunny rabbit.\NCan't you see I've won?
+Dialogue: 0,0:09:20.47,0:09:23.70,Default,,0,0,0,,Ha ha ha ha ha!\NCome on, bunny!
+Dialogue: 0,0:09:23.70,0:09:24.70,Default,,0,0,0,,Eeehhhh!
+Dialogue: 0,0:09:24.70,0:09:26.47,Default,,0,0,0,,That the best you've got?
+Dialogue: 0,0:09:26.47,0:09:28.24,Default,,0,0,0,,Now it's my turn.
+Dialogue: 0,0:09:28.23,0:09:30.76,Default,,0,0,0,,Time to do the\Ntrolbot crunch!
+Dialogue: 0,0:09:30.77,0:09:33.64,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:09:33.63,0:09:36.50,Default,,0,0,0,,Oh... what a dream.
+Dialogue: 0,0:09:46.83,0:09:48.30,Default,,0,0,0,,Another bad night.
+Dialogue: 0,0:09:48.30,0:09:51.13,Default,,0,0,0,,I keep having the same\Nnightmare over and over.
+Dialogue: 0,0:09:51.13,0:09:53.26,Default,,0,0,0,,I'm making my super booster\Npick-me-up shake.
+Dialogue: 0,0:09:53.27,0:09:54.74,Default,,0,0,0,,Would you care for one?
+Dialogue: 0,0:09:54.73,0:09:58.10,Default,,0,0,0,,Naw. I'm too shaken\Nfor a shake.
+Dialogue: 0,0:09:58.10,0:09:59.73,Default,,0,0,0,,Am I still dreamin'?
+Dialogue: 0,0:09:59.73,0:10:03.50,Default,,0,0,0,,'Cause I feel like I've done\Nthis exact same thing before.
+Dialogue: 0,0:10:03.50,0:10:04.57,Default,,0,0,0,,[Yawns]
+Dialogue: 0,0:10:04.57,0:10:08.37,Default,,0,0,0,,Hello! You mean like\Nevery single morning?
+Dialogue: 0,0:10:13.20,0:10:14.50,Default,,0,0,0,,No, Lexi. I mean rev.
+Dialogue: 0,0:10:14.50,0:10:18.00,Default,,0,0,0,,You. This. It...\NIt's all too familiar.
+Dialogue: 0,0:10:18.00,0:10:20.70,Default,,0,0,0,,Hel-lo. We only make\Nthe same breakfasty thing
+Dialogue: 0,0:10:20.70,0:10:21.80,Default,,0,0,0,,every single morning.
+Dialogue: 0,0:10:21.80,0:10:23.33,Default,,0,0,0,,And that...\NWhat you just said
+Dialogue: 0,0:10:23.33,0:10:25.63,Default,,0,0,0,,I'm sure you've\Nsaid before!
+Dialogue: 0,0:10:25.63,0:10:27.50,Default,,0,0,0,,Sounds like deja vu.
+Dialogue: 0,0:10:27.50,0:10:28.67,Default,,0,0,0,,Zsa zsa who?
+Dialogue: 0,0:10:28.67,0:10:30.07,Default,,0,0,0,,Deja vu.
+Dialogue: 0,0:10:30.07,0:10:31.70,Default,,0,0,0,,The sense that you're\Nexperiencing something
+Dialogue: 0,0:10:31.70,0:10:33.33,Default,,0,0,0,,over and over again.
+Dialogue: 0,0:10:33.33,0:10:35.26,Default,,0,0,0,,Loonatics, your assistance\Nis urgently needed
+Dialogue: 0,0:10:35.27,0:10:36.97,Default,,0,0,0,,at the acmetropolis\Nmilitary weapons lab.
+Dialogue: 0,0:10:36.97,0:10:39.94,Default,,0,0,0,,Hey, uh... You thinkin'\Nwhat I'm thinkin'?
+Dialogue: 0,0:10:39.93,0:10:40.93,Default,,0,0,0,,Yeah. Your deja vu
+Dialogue: 0,0:10:40.93,0:10:42.46,Default,,0,0,0,,just became a team sport.
+Dialogue: 0,0:10:42.47,0:10:46.17,Default,,0,0,0,,Then I'm thinkin' what you're\Nthinkin's what I'm thinkin'.
+Dialogue: 0,0:10:46.17,0:10:47.94,Default,,0,0,0,,We're on it, zodavia.
+Dialogue: 0,0:10:47.93,0:10:50.46,Default,,0,0,0,,Let's jet!
+Dialogue: 0,0:10:50.47,0:10:53.24,Default,,0,0,0,,[Ringing]
+Dialogue: 0,0:10:53.23,0:10:55.16,Default,,0,0,0,,Yes? Make it snappy,\Nchappy.
+Dialogue: 0,0:10:55.17,0:10:56.94,Default,,0,0,0,,We're about to\Nsave the city.
+Dialogue: 0,0:10:56.93,0:10:59.10,Default,,0,0,0,,My name is Dr.\NFidel chroniker, and...
+Dialogue: 0,0:10:59.10,0:11:01.57,Default,,0,0,0,,Blabbity-blah. Heard it\Nbefore. Bored me then.
+Dialogue: 0,0:11:01.57,0:11:03.60,Default,,0,0,0,,Now, knock it off\Nwith the prank phone calls!
+Dialogue: 0,0:11:03.60,0:11:06.20,Default,,0,0,0,,Please... don't hang\Nup! My grandson...
+Dialogue: 0,0:11:06.20,0:11:08.97,Default,,0,0,0,,Ho ho ho. What a nut!
+Dialogue: 0,0:11:08.97,0:11:10.10,Default,,0,0,0,,Eh... oh!
+Dialogue: 0,0:11:10.10,0:11:12.43,Default,,0,0,0,,Loonatics, so glad you're here.
+Dialogue: 0,0:11:12.43,0:11:15.30,Default,,0,0,0,,Someone calling himself\Ntime skip has broken in,
+Dialogue: 0,0:11:15.30,0:11:17.83,Default,,0,0,0,,claiming we stole his design\Nfor the trolbot 9000.
+Dialogue: 0,0:11:17.83,0:11:20.40,Default,,0,0,0,,Duck: Not the trolbot 9000!
+Dialogue: 0,0:11:20.40,0:11:23.83,Default,,0,0,0,,Colonel: I'm afraid so.\NIf he gets inside that bot,
+Dialogue: 0,0:11:23.83,0:11:25.13,Default,,0,0,0,,nobody'll be able to stop him.
+Dialogue: 0,0:11:25.13,0:11:27.00,Default,,0,0,0,,We've been trying\Nto pin him down,
+Dialogue: 0,0:11:27.00,0:11:29.20,Default,,0,0,0,,but he continues to breach\Nour security measures.
+Dialogue: 0,0:11:29.20,0:11:31.17,Default,,0,0,0,,That bot is mine! Got it?
+Dialogue: 0,0:11:31.17,0:11:35.14,Default,,0,0,0,,And no bunch of super freaks\Nare gonna stop me!
+Dialogue: 0,0:11:44.10,0:11:46.73,Default,,0,0,0,,We don't understand\Nhow he's moving so fast
+Dialogue: 0,0:11:46.73,0:11:48.06,Default,,0,0,0,,or how to counter it.
+Dialogue: 0,0:11:48.07,0:11:50.07,Default,,0,0,0,,My guess is he's inducing\Ntemporal displacement
+Dialogue: 0,0:11:50.07,0:11:53.74,Default,,0,0,0,,by fragmenting\Nthe quantum fabric.
+Dialogue: 0,0:11:53.73,0:11:56.10,Default,,0,0,0,,He's manipulating time.
+Dialogue: 0,0:11:57.83,0:12:00.83,Default,,0,0,0,,Jumping just ahead of us?
+Dialogue: 0,0:12:02.00,0:12:03.37,Default,,0,0,0,,Slam: Huh?
+Dialogue: 0,0:12:03.37,0:12:05.00,Default,,0,0,0,,We have to contact\NDr. Fidel chroniker.
+Dialogue: 0,0:12:05.00,0:12:07.17,Default,,0,0,0,,He's the world's foremost genius
+Dialogue: 0,0:12:07.17,0:12:08.50,Default,,0,0,0,,on time/displacement theory.
+Dialogue: 0,0:12:08.50,0:12:09.60,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:12:09.60,0:12:11.63,Default,,0,0,0,,That old crank called\Nh.Q. This morning,
+Dialogue: 0,0:12:11.63,0:12:13.96,Default,,0,0,0,,trying to hoodwink us\Ninto dealing with
+Dialogue: 0,0:12:13.97,0:12:16.57,Default,,0,0,0,,his totally out of\Ncontrol grandson!
+Dialogue: 0,0:12:16.57,0:12:19.50,Default,,0,0,0,,Time skip: Loonatics!
+Dialogue: 0,0:12:19.50,0:12:22.37,Default,,0,0,0,,This is a wild guess, but do\Nyou think he fits the bill?
+Dialogue: 0,0:12:22.37,0:12:24.24,Default,,0,0,0,,Oh?
+Dialogue: 0,0:12:26.00,0:12:28.63,Default,,0,0,0,,Time skip: Let's take\Na tour of the city.
+Dialogue: 0,0:12:29.80,0:12:30.80,Default,,0,0,0,,My new metalo-converter
+Dialogue: 0,0:12:30.80,0:12:34.00,Default,,0,0,0,,would turn that thing to dust...
+Dialogue: 0,0:12:34.00,0:12:35.80,Default,,0,0,0,,But it's back at headquarters.
+Dialogue: 0,0:12:35.80,0:12:40.10,Default,,0,0,0,,Lexi, you warm it up while\Nwe pay Dr. Chroniker a visit.
+Dialogue: 0,0:12:43.13,0:12:47.46,Default,,0,0,0,,Loonatics, it's about time\Nyou showed up!
+Dialogue: 0,0:12:47.47,0:12:50.37,Default,,0,0,0,,It's an honor to meet\Nyou, Dr. Chroniker.
+Dialogue: 0,0:12:50.37,0:12:52.04,Default,,0,0,0,,I've read all your research
+Dialogue: 0,0:12:52.03,0:12:52.90,Default,,0,0,0,,on time displacement.
+Dialogue: 0,0:12:52.90,0:12:54.77,Default,,0,0,0,,Thank you for coming...
+Dialogue: 0,0:12:54.77,0:12:56.30,Default,,0,0,0,,At long last.
+Dialogue: 0,0:12:56.30,0:12:57.97,Default,,0,0,0,,Eh, what's up with that, doc?
+Dialogue: 0,0:12:57.97,0:12:59.70,Default,,0,0,0,,How'd you know\Nwe'd be here at all?
+Dialogue: 0,0:12:59.70,0:13:04.63,Default,,0,0,0,,I've called you every day\Nfor the last 5 days.
+Dialogue: 0,0:13:04.63,0:13:06.46,Default,,0,0,0,,Wait a minute...\N5 days?
+Dialogue: 0,0:13:06.47,0:13:09.50,Default,,0,0,0,,I've been resetting each\Nday back to its beginning.
+Dialogue: 0,0:13:09.50,0:13:14.03,Default,,0,0,0,,Ace: That explains\Nthe deja vu!
+Dialogue: 0,0:13:14.03,0:13:16.53,Default,,0,0,0,,Your time displacer...\NIt works?
+Dialogue: 0,0:13:16.53,0:13:20.36,Default,,0,0,0,,Yes. Unfortunately,\Nmy grandson Arthur...
+Dialogue: 0,0:13:20.37,0:13:23.47,Default,,0,0,0,,Who now calls himself\Ntime skip...
+Dialogue: 0,0:13:23.47,0:13:26.37,Default,,0,0,0,,Was irradiated by it\None week ago.
+Dialogue: 0,0:13:26.37,0:13:30.54,Default,,0,0,0,,It imbued him with the\Npower to phase time,
+Dialogue: 0,0:13:30.53,0:13:33.70,Default,,0,0,0,,enabling him to leap\Nmoments ahead of the rest of us.
+Dialogue: 0,0:13:33.70,0:13:34.83,Default,,0,0,0,,That doesn't explain
+Dialogue: 0,0:13:34.83,0:13:37.23,Default,,0,0,0,,why he stole the trolbot 9000.
+Dialogue: 0,0:13:37.23,0:13:40.46,Default,,0,0,0,,Arthur's quite a\Ngenius himself.
+Dialogue: 0,0:13:40.47,0:13:42.44,Default,,0,0,0,,He spent years\Ndesigning a weapon
+Dialogue: 0,0:13:42.43,0:13:45.23,Default,,0,0,0,,exactly like the\Ntrolbot 9000.
+Dialogue: 0,0:13:45.23,0:13:49.53,Default,,0,0,0,,When he learned the military\Ndeveloped a bigger, meaner bot,
+Dialogue: 0,0:13:49.53,0:13:51.30,Default,,0,0,0,,he... he took it hard.
+Dialogue: 0,0:13:51.30,0:13:55.27,Default,,0,0,0,,He set out to acquire\Nwhat he believes to be his.
+Dialogue: 0,0:13:55.27,0:13:58.77,Default,,0,0,0,,And that's why I was calling!
+Dialogue: 0,0:13:58.77,0:14:00.77,Default,,0,0,0,,All right, all right!
+Dialogue: 0,0:14:00.77,0:14:02.34,Default,,0,0,0,,Next time, I'll\Ntake a message.
+Dialogue: 0,0:14:02.33,0:14:04.80,Default,,0,0,0,,I'm a super hero,\Nnot a secretary.
+Dialogue: 0,0:14:04.80,0:14:06.97,Default,,0,0,0,,In order to defeat\Nmy grandson,
+Dialogue: 0,0:14:06.97,0:14:09.44,Default,,0,0,0,,we have to set a time trap.
+Dialogue: 0,0:14:09.43,0:14:11.70,Default,,0,0,0,,You can show us\Nwhat he's gonna do?
+Dialogue: 0,0:14:11.70,0:14:13.97,Default,,0,0,0,,Of course. Observe.
+Dialogue: 0,0:14:13.97,0:14:15.34,Default,,0,0,0,,Time out, loonatics.
+Dialogue: 0,0:14:15.33,0:14:17.93,Default,,0,0,0,,Chroniker: Now watch\Nas he freezes time
+Dialogue: 0,0:14:17.93,0:14:20.56,Default,,0,0,0,,and gets past\Nyou and the security,
+Dialogue: 0,0:14:20.57,0:14:22.50,Default,,0,0,0,,allowing him to enter\Nthe trolbot undetected.
+Dialogue: 0,0:14:22.50,0:14:25.37,Default,,0,0,0,,Once inside...\NHe's unstoppable.
+Dialogue: 0,0:14:25.37,0:14:28.54,Default,,0,0,0,,Let's take a tour of the city!
+Dialogue: 0,0:14:31.13,0:14:34.53,Default,,0,0,0,,Duck: Wait.\NThis looks familiar.
+Dialogue: 0,0:14:34.53,0:14:39.20,Default,,0,0,0,,Ace: Right. We chase the bot,\Nand he beats us.
+Dialogue: 0,0:14:39.20,0:14:40.70,Default,,0,0,0,,Hey, can this contraption
+Dialogue: 0,0:14:40.70,0:14:42.43,Default,,0,0,0,,send things back through time?
+Dialogue: 0,0:14:42.43,0:14:44.06,Default,,0,0,0,,Yes, of course.
+Dialogue: 0,0:14:44.07,0:14:46.20,Default,,0,0,0,,Hmm. Let's get\Na head start.
+Dialogue: 0,0:14:46.20,0:14:48.23,Default,,0,0,0,,Tech: Dr. Chroniker,\Nrewind the clock.
+Dialogue: 0,0:14:48.23,0:14:52.73,Default,,0,0,0,,Ace: So we can undo\Nthe deja vu.
+Dialogue: 0,0:15:02.67,0:15:05.64,Default,,0,0,0,,[Yawns] Breakfast?
+Dialogue: 0,0:15:05.63,0:15:11.13,Default,,0,0,0,,Apparently, you had me send\Nthis to you from later today.
+Dialogue: 0,0:15:11.13,0:15:12.96,Default,,0,0,0,,I had you send me\Nwhat from when?
+Dialogue: 0,0:15:12.97,0:15:16.00,Default,,0,0,0,,Oh. And also these plans for\NDr. Chroniker's time displacer.
+Dialogue: 0,0:15:16.00,0:15:18.10,Default,,0,0,0,,I had you send us what from who?
+Dialogue: 0,0:15:18.10,0:15:21.43,Default,,0,0,0,,Oh, please. Notes sent\Nfrom later today?
+Dialogue: 0,0:15:21.43,0:15:22.53,Default,,0,0,0,,Ridiculous!
+Dialogue: 0,0:15:22.53,0:15:24.00,Default,,0,0,0,,Zodavia'll straighten\Nthis out when she calls
+Dialogue: 0,0:15:24.00,0:15:25.30,Default,,0,0,0,,in the next few seconds...
+Dialogue: 0,0:15:25.30,0:15:27.83,Default,,0,0,0,,[Gasps]
+Dialogue: 0,0:15:27.83,0:15:29.63,Default,,0,0,0,,Huh?
+Dialogue: 0,0:15:29.63,0:15:32.70,Default,,0,0,0,,Loonatics, your assistance\Nis urgently needed
+Dialogue: 0,0:15:32.70,0:15:34.43,Default,,0,0,0,,at the acmetropolis\Nmilitary weapons lab.
+Dialogue: 0,0:15:34.43,0:15:37.03,Default,,0,0,0,,Someone's broken in\Nand is trying to steal...
+Dialogue: 0,0:15:37.03,0:15:40.03,Default,,0,0,0,,The trolbot 9000.\NHow do I know this again?
+Dialogue: 0,0:15:40.03,0:15:41.86,Default,,0,0,0,,Because we're all\Nremembering shadows
+Dialogue: 0,0:15:41.87,0:15:44.30,Default,,0,0,0,,of the future...\NMental flash-forwards.
+Dialogue: 0,0:15:44.30,0:15:47.57,Default,,0,0,0,,We're moving in time through\Na day that's already happened.
+Dialogue: 0,0:15:47.57,0:15:50.20,Default,,0,0,0,,But there's something\Ndifferent about today.
+Dialogue: 0,0:15:50.20,0:15:52.27,Default,,0,0,0,,You thinkin' what\NI'm thinkin'?
+Dialogue: 0,0:15:52.27,0:15:54.24,Default,,0,0,0,,I was already\Nthinking it yesterday.
+Dialogue: 0,0:15:54.23,0:15:57.20,Default,,0,0,0,,Listen up. Some of this\Nmight not make any sense...
+Dialogue: 0,0:15:57.20,0:15:58.30,Default,,0,0,0,,Like it ever does.
+Dialogue: 0,0:15:58.30,0:16:01.37,Default,,0,0,0,,But here's what we're gonna do.
+Dialogue: 0,0:16:02.73,0:16:06.83,Default,,0,0,0,,This'll be a piece of cake.\NNo security alarms.
+Dialogue: 0,0:16:09.03,0:16:10.73,Default,,0,0,0,,Nobody home?
+Dialogue: 0,0:16:10.73,0:16:11.76,Default,,0,0,0,,Weird.
+Dialogue: 0,0:16:11.77,0:16:13.14,Default,,0,0,0,,Not that I mind.
+Dialogue: 0,0:16:13.13,0:16:15.56,Default,,0,0,0,,Ha ha ha ha ha!
+Dialogue: 0,0:16:20.63,0:16:22.16,Default,,0,0,0,,They stole my design,
+Dialogue: 0,0:16:22.17,0:16:24.94,Default,,0,0,0,,but they have no idea\Nwhat this baby can do.
+Dialogue: 0,0:16:24.93,0:16:30.56,Default,,0,0,0,,That's right. We're gonna\Nget you outta here right now.
+Dialogue: 0,0:16:30.57,0:16:33.74,Default,,0,0,0,,Look at that. Little skippy\Nshowed up right on schedule.
+Dialogue: 0,0:16:33.73,0:16:36.53,Default,,0,0,0,,[Gibberish]
+Dialogue: 0,0:16:36.53,0:16:38.66,Default,,0,0,0,,Yeah. You can kick\Nhis sorry butt...
+Dialogue: 0,0:16:38.67,0:16:40.20,Default,,0,0,0,,Right after me.
+Dialogue: 0,0:16:40.20,0:16:42.73,Default,,0,0,0,,Lexi, over P.A.: Surrender now,\Nand no one gets hurt.
+Dialogue: 0,0:16:42.73,0:16:44.50,Default,,0,0,0,,That bot is mine!
+Dialogue: 0,0:16:44.50,0:16:48.17,Default,,0,0,0,,And no bunch of super\Nfreaks are gonna stop me!
+Dialogue: 0,0:16:58.50,0:17:01.67,Default,,0,0,0,,If I can't have it...\NNeither will you.
+Dialogue: 0,0:17:14.47,0:17:17.80,Default,,0,0,0,,Gotta keep heading\Ntoward h.Q.!
+Dialogue: 0,0:17:22.50,0:17:23.53,Default,,0,0,0,,Ha ha ha!
+Dialogue: 0,0:17:23.53,0:17:25.36,Default,,0,0,0,,Gonna have to do\Nway better than that!
+Dialogue: 0,0:17:26.53,0:17:29.26,Default,,0,0,0,,Come on, Lexi.\NBring him on home.
+Dialogue: 0,0:17:29.27,0:17:31.47,Default,,0,0,0,,This time we're ready.
+Dialogue: 0,0:17:31.47,0:17:33.14,Default,,0,0,0,,Just in case.
+Dialogue: 0,0:17:33.13,0:17:35.63,Default,,0,0,0,,Rev, you know what to do.
+Dialogue: 0,0:17:35.63,0:17:38.06,Default,,0,0,0,,Good thing you had me\Nsend Dr. Chroniker's plans
+Dialogue: 0,0:17:38.07,0:17:39.34,Default,,0,0,0,,back to us through time.
+Dialogue: 0,0:17:39.33,0:17:42.66,Default,,0,0,0,,Just thinkin' ahead.\NBackwards.
+Dialogue: 0,0:17:47.70,0:17:48.93,Default,,0,0,0,,[[Beeping]
+Dialogue: 0,0:17:48.93,0:17:51.06,Default,,0,0,0,,Now, tech! Fire!
+Dialogue: 0,0:17:53.40,0:17:55.43,Default,,0,0,0,,Ooh! Oh!
+Dialogue: 0,0:17:55.43,0:17:59.16,Default,,0,0,0,,Aah!
+Dialogue: 0,0:17:59.17,0:18:01.84,Default,,0,0,0,,Courtesy of your granddad,\Nyour own personal time trap.
+Dialogue: 0,0:18:01.83,0:18:03.80,Default,,0,0,0,,Hope you like it.\NBuh-bye!
+Dialogue: 0,0:18:07.53,0:18:09.30,Default,,0,0,0,,Duck: Hope you're not\Nclaustrophobic.
+Dialogue: 0,0:18:09.30,0:18:13.23,Default,,0,0,0,,Lexi: 'Cause that bubble's going\Nto hold you for a long time.
+Dialogue: 0,0:18:13.23,0:18:17.20,Default,,0,0,0,,Let me outta here!
+Dialogue: 0,0:18:17.20,0:18:18.83,Default,,0,0,0,,I'd say better luck\Nnext time, skippy,
+Dialogue: 0,0:18:18.83,0:18:20.23,Default,,0,0,0,,but your time's up.
+Dialogue: 0,0:18:20.23,0:18:22.90,Default,,0,0,0,,Which is good. 'Cause\Nwe're all out of time jokes.
+Dialogue: 0,0:18:22.90,0:18:24.63,Default,,0,0,0,,This bubble won't\Nkeep me forever.
+Dialogue: 0,0:18:24.63,0:18:25.70,Default,,0,0,0,,Then what do you do, huh?!
+Dialogue: 0,0:18:25.70,0:18:29.20,Default,,0,0,0,,Don't worry. I'll soon\Nneutralize your powers.
+Dialogue: 0,0:18:29.20,0:18:31.50,Default,,0,0,0,,You can't do this to me!
+Dialogue: 0,0:18:31.50,0:18:33.17,Default,,0,0,0,,I can... And I will.
+Dialogue: 0,0:18:33.17,0:18:35.00,Default,,0,0,0,,It's for the best.
+Dialogue: 0,0:18:35.00,0:18:37.53,Default,,0,0,0,,[Sirens approach]
+Dialogue: 0,0:18:37.53,0:18:39.80,Default,,0,0,0,,No!
+Dialogue: 0,0:18:39.80,0:18:42.20,Default,,0,0,0,,Duck: Bon voyage.\NSee ya last week.
+Dialogue: 0,0:18:42.20,0:18:44.43,Default,,0,0,0,,[Time skip yelling]
+Dialogue: 0,0:18:44.43,0:18:46.53,Default,,0,0,0,,Noooo!
+Dialogue: 0,0:18:48.03,0:18:51.10,Default,,0,0,0,,And I thought this day\Nwould never end.
+Dialogue: 0,0:18:51.10,0:18:55.83,Default,,0,0,0,,And I didn't know\Nyou were gonna say that.
